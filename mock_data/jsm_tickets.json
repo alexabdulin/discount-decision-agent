@@ -1,0 +1,100 @@
+{
+  "tickets": [
+    {
+      "ticket_id": "JSM-1001",
+      "customer_name": "Acme Corp",
+      "summary": "Complete service outage affecting all users",
+      "description": "Starting at 2025-12-10 08:00 UTC, all services became unavailable for Acme Corp. The outage lasted approximately 2 hours and 30 minutes. Root cause was identified as a database failover issue in the primary data center. All services were restored by 10:30 UTC. Impact: 100% of users were affected, no workaround was available during the outage.",
+      "status": "Resolved",
+      "priority": "Critical",
+      "created_date": "2025-12-10",
+      "resolved_date": "2025-12-10",
+      "outage_duration_minutes": 150,
+      "category": "Service Outage"
+    },
+    {
+      "ticket_id": "JSM-1002",
+      "customer_name": "Acme Corp",
+      "summary": "Intermittent API errors",
+      "description": "Acme Corp reported intermittent 500 errors on the reporting API. The issue was observed between 2025-12-15 14:00 and 15:00 UTC. Approximately 20% of API calls failed during this window. Root cause was a memory leak in the reporting microservice. Hotfix deployed at 15:05 UTC.",
+      "status": "Resolved",
+      "priority": "High",
+      "created_date": "2025-12-15",
+      "resolved_date": "2025-12-15",
+      "outage_duration_minutes": 60,
+      "category": "Partial Outage"
+    },
+    {
+      "ticket_id": "JSM-1003",
+      "customer_name": "Acme Corp",
+      "summary": "Slow dashboard loading times",
+      "description": "Customer reported that dashboards are taking over 30 seconds to load. Investigation revealed high database query times due to missing indexes. Issue was resolved by adding proper indexes.",
+      "status": "Resolved",
+      "priority": "Medium",
+      "created_date": "2025-12-20",
+      "resolved_date": "2025-12-21",
+      "outage_duration_minutes": 0,
+      "category": "Performance"
+    },
+    {
+      "ticket_id": "JSM-1004",
+      "customer_name": "Beta Industries",
+      "summary": "Brief login page unavailability",
+      "description": "Beta Industries experienced a brief 15-minute outage on the login page on 2025-12-18 at 09:00 UTC. The issue was caused by a misconfigured load balancer rule during a routine deployment. The issue was quickly identified and rolled back. Total downtime: 15 minutes.",
+      "status": "Resolved",
+      "priority": "Medium",
+      "created_date": "2025-12-18",
+      "resolved_date": "2025-12-18",
+      "outage_duration_minutes": 15,
+      "category": "Service Outage"
+    },
+    {
+      "ticket_id": "JSM-1005",
+      "customer_name": "Gamma Solutions",
+      "summary": "Major platform outage - 4 hours",
+      "description": "Gamma Solutions experienced a major platform outage lasting 4 hours on 2025-12-05 from 02:00 to 06:00 UTC. The root cause was a catastrophic failure in the storage layer. All customer data was safe, but services were completely unavailable. This caused significant business disruption for the customer.",
+      "status": "Resolved",
+      "priority": "Critical",
+      "created_date": "2025-12-05",
+      "resolved_date": "2025-12-05",
+      "outage_duration_minutes": 240,
+      "category": "Service Outage"
+    },
+    {
+      "ticket_id": "JSM-1006",
+      "customer_name": "Delta Technologies",
+      "summary": "Extended outage on data processing pipeline",
+      "description": "Delta Technologies experienced a 3-hour outage on their data processing pipeline on 2025-12-12 from 11:00 to 14:00 UTC. The root cause was a failed deployment that corrupted configuration files. Full rollback was required. Customer's batch processing jobs were delayed by over 5 hours.",
+      "status": "Resolved",
+      "priority": "Critical",
+      "created_date": "2025-12-12",
+      "resolved_date": "2025-12-12",
+      "outage_duration_minutes": 180,
+      "category": "Service Outage"
+    },
+    {
+      "ticket_id": "JSM-1007",
+      "customer_name": "Delta Technologies",
+      "summary": "Notification service down",
+      "description": "The notification service was unavailable for Delta Technologies for approximately 45 minutes on 2025-12-22. Email and push notifications were not delivered during this time. The issue was caused by a third-party email provider outage.",
+      "status": "Resolved",
+      "priority": "High",
+      "created_date": "2025-12-22",
+      "resolved_date": "2025-12-22",
+      "outage_duration_minutes": 45,
+      "category": "Partial Outage"
+    },
+    {
+      "ticket_id": "JSM-1008",
+      "customer_name": "Epsilon Services",
+      "summary": "Scheduled maintenance caused unexpected 20-minute downtime",
+      "description": "During a scheduled maintenance window on 2025-12-28, Epsilon Services experienced an unexpected 20-minute downtime beyond the maintenance window. The extra downtime was caused by a slower-than-expected database migration. The customer was notified in advance about the maintenance but not about the extended downtime.",
+      "status": "Resolved",
+      "priority": "Low",
+      "created_date": "2025-12-28",
+      "resolved_date": "2025-12-28",
+      "outage_duration_minutes": 20,
+      "category": "Maintenance"
+    }
+  ]
+}

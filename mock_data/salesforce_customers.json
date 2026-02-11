@@ -1,0 +1,54 @@
+{
+  "customers": [
+    {
+      "customer_name": "Acme Corp",
+      "contact_email": "john.smith@acmecorp.com",
+      "contact_name": "John Smith",
+      "mrr_usd": 5000,
+      "debt_usd": 0,
+      "support_tickets_last_month": 5,
+      "contract_start_date": "2024-01-15",
+      "plan": "Enterprise"
+    },
+    {
+      "customer_name": "Beta Industries",
+      "contact_email": "jane.doe@betaindustries.com",
+      "contact_name": "Jane Doe",
+      "mrr_usd": 800,
+      "debt_usd": 0,
+      "support_tickets_last_month": 1,
+      "contract_start_date": "2024-06-01",
+      "plan": "Starter"
+    },
+    {
+      "customer_name": "Gamma Solutions",
+      "contact_email": "alex.johnson@gammasolutions.com",
+      "contact_name": "Alex Johnson",
+      "mrr_usd": 3000,
+      "debt_usd": 1500,
+      "support_tickets_last_month": 2,
+      "contract_start_date": "2023-09-10",
+      "plan": "Professional"
+    },
+    {
+      "customer_name": "Delta Technologies",
+      "contact_email": "sarah.connor@deltatech.com",
+      "contact_name": "Sarah Connor",
+      "mrr_usd": 12000,
+      "debt_usd": 0,
+      "support_tickets_last_month": 7,
+      "contract_start_date": "2023-03-20",
+      "plan": "Enterprise"
+    },
+    {
+      "customer_name": "Epsilon Services",
+      "contact_email": "mike.ross@epsilonservices.com",
+      "contact_name": "Mike Ross",
+      "mrr_usd": 2500,
+      "debt_usd": 0,
+      "support_tickets_last_month": 1,
+      "contract_start_date": "2025-01-05",
+      "plan": "Professional"
+    }
+  ]
+}
